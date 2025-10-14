@@ -33,7 +33,7 @@ Ele gera leituras de temperatura aleatórias, emite **alertas inteligentes** qua
 ---
 ## ⚙️ Como executar
 
-1. Clone este repositório no tmd:
+1. Clone este repositório no cmd:
    ```bash
    git clone https://github.com/iasminVih6/temperatura-de-um-firmware.git
    -----
